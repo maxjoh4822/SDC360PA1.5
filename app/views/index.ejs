@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title><%= headerTitle %></title>
+    </head>
+    <body>
+
+        <h2> 
+            My Name: <%= studentName %>
+        </h2>
+
+        <h2> 
+            <li><%= headerTitle %></li>
+        </h2>
+           
+        <ul> 
+            <% meanDefinitions.forEach(function(definition) { %>
+                
+                <li><%= definition %></li>
+
+            <% }); %>
+
+        </ul>
+        
+    </body>
+
+</html>
